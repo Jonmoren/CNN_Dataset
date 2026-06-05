@@ -1,0 +1,29 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache/build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# MATLAB temporary files
+*.asv
+*.m~
+slprj/
+
+# Keep /data out of git (strict for generated datasets)
+/data/**/*.mat
+/data/**/*.h5
+/data/**/*.npy
+/data/*.mat
+/data/*.h5
+/data/*.npy
+
+# Ignore any other runtime content generated under /data
+/data/**
+
+# Allow microphone geometry XML under /config
+!/config/
+!/config/**/*.xml
