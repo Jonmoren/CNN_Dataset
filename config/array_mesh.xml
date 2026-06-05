@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MicArray name="array_mesh">
+    <pos Name="M1" x="-0.05" y="-0.05" z="0.0" />
+    <pos Name="M2" x="0.05" y="-0.05" z="0.0" />
+    <pos Name="M3" x="0.05" y="0.05" z="0.0" />
+    <pos Name="M4" x="-0.05" y="0.05" z="0.0" />
+</MicArray>
