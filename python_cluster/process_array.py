@@ -27,6 +27,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--y-min", type=float, default=-1.0)
     parser.add_argument("--y-max", type=float, default=1.0)
     parser.add_argument("--increment", type=float, default=0.05, help="Grid spacing in meters.")
+    parser.add_argument("--block-size", type=int, default=1024, help="FFT block size for PowerSpectra.")
     return parser
 
 
@@ -49,7 +50,7 @@ def main() -> None:
         increment=args.increment,
     )
 
-    spectra = PowerSpectra(time_data=time_data, block_size=1024, window="Hanning")
+    spectra = PowerSpectra(time_data=time_data, block_size=args.block_size, window="Hanning")
     steering = SteeringVector(grid=grid, mics=mics)
     beamformer = BeamformerBase(freq_data=spectra, steer=steering)
 

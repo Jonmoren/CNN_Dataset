@@ -33,9 +33,9 @@ Ejemplo de ejecución:
 
 ```bash
 python python_cluster/process_array.py \
-  --input-h5 /tmp/workspace/Jonmoren/CNN_Dataset/data/jet_noise_case01.h5 \
-  --mic-xml /tmp/workspace/Jonmoren/CNN_Dataset/config/array_mesh.xml \
-  --output-npy /tmp/workspace/Jonmoren/CNN_Dataset/data/beamformer_case01.npy \
+  --input-h5 data/jet_noise_case01.h5 \
+  --mic-xml config/array_mesh.xml \
+  --output-npy data/beamformer_case01.npy \
   --freq 4000 --octave 1
 ```
 
